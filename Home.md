@@ -3,7 +3,7 @@ JSCommunicator is a WebRTC communication tool developed in HTML, CSS and JavaScr
 JSCommunicator is a free software licensed under the GNU General Public License v2.0. There is no requirement for plugins and no lock-in to a particular service provider.
 Other free software projects such as the DruCall plugin for Drupal choose JSCommunicator to limit exposure to the complexity of SIP.
 One of the challenges we encountered during this task was how to create a plug-in for WebRTC with Laravel, which was never done before. After numerous attempts we managed to figure that out and do it.
-![20953690_144877732773689_8453606546301424981_n.jpg](20953690_144877732773689_8453606546301424981_n.jpg)
+
 
 
 
